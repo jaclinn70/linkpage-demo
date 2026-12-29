@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Студио за красота „Аура“ — Добрич (ДЕМО)</title>
+<meta name="description" content="Демо страница с всички връзки на малък бизнес: записване, услуги и цени, социални мрежи и адрес.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(160deg, #f7e8e4 0%, #f3e2ee 55%, #e6e0f5 100%);
+    min-height: 100vh;
+    display: flex; justify-content: center;
+    padding: 28px 16px 40px;
+    color: #3d2c35;
+  }
+  .card { width: 100%; max-width: 420px; text-align: center; }
+  .demo-badge {
+    display: inline-block; background: #3d2c35; color: #fff;
+    font-size: 11px; letter-spacing: 2px; padding: 5px 14px;
+    border-radius: 999px; margin-bottom: 18px;
+  }
+  .avatar {
+    width: 104px; height: 104px; margin: 0 auto 14px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d98aa6, #a678c9);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 44px; font-weight: 600;
+    box-shadow: 0 10px 28px rgba(166,120,201,.35);
+    border: 4px solid rgba(255,255,255,.85);
+  }
+  h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+  .tagline { font-size: 15px; color: #7a5f6e; margin-bottom: 8px; }
+  .city { font-size: 13px; color: #9a7f8e; margin-bottom: 26px; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  a.btn {
+    display: flex; align-items: center; gap: 14px;
+    background: rgba(255,255,255,.88);
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 16px; padding: 16px 18px;
+    text-decoration: none; color: #3d2c35;
+    font-size: 16px; font-weight: 600; text-align: left;
+    box-shadow: 0 4px 16px rgba(61,44,53,.08);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  a.btn:hover, a.btn:active { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(61,44,53,.14); }
+  a.btn .icon {
+    flex: 0 0 40px; width: 40px; height: 40px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 19px; color: #fff;
+  }
+  a.btn small { display: block; font-size: 13px; font-weight: 400; color: #9a7f8e; margin-top: 2px; }
+  .i-book { background: #7c5cbf; }
+  .i-insta { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
+  .i-fb { background: #1877f2; }
+  .i-price { background: #d98aa6; }
+  .i-map { background: #4f9d7a; }
+  .i-review { background: #e0a83c; }
+  .hours {
+    margin-top: 22px; background: rgba(255,255,255,.6);
+    border-radius: 16px; padding: 14px 18px;
+    font-size: 14px; color: #7a5f6e; line-height: 1.55;
+  }
+  footer { margin-top: 26px; font-size: 12px; color: #a98b9b; line-height: 1.6; }
+  footer a { color: #7c5cbf; text-decoration: none; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="demo-badge">ДЕМО · DEMO</div>
+    <div class="avatar">А</div>
+    <h1>Студио за красота „Аура“</h1>
+    <p class="tagline">Маникюр · Педикюр · Вежди и мигли</p>
+    <p class="city">Добрич</p>
+
+    <nav class="links">
+      <a class="btn" href="#">
+        <span class="icon i-book">✎</span>
+        <span>Запиши час<small>Viber или обаждане — отговаряме бързо</small></span>
+      </a>
+      <a class="btn" href="#">
+        <span class="icon i-insta">◎</span>
+        <span>Instagram<small>Снимки на работата ни всеки ден</small></span>
+      </a>
+      <a class="btn" href="#">
+        <span class="icon i-fb">f</span>
+        <span>Facebook<small>Новини и свободни часове</small></span>
+      </a>
+      <a class="btn" href="#">
+        <span class="icon i-price">€</span>
+        <span>Услуги и цени<small>Актуален ценоразпис</small></span>
+      </a>
+      <a class="btn" href="#">
+        <span class="icon i-map">⌖</span>
+        <span>Как да ни намерите<small>Адрес и маршрут в Google Maps</small></span>
+      </a>
+      <a class="btn" href="#">
+        <span class="icon i-review">★</span>
+        <span>Отзиви на клиенти<small>Какво казват за нас</small></span>
+      </a>
+    </nav>
+
+    <div class="hours">
+      Работно време: понеделник – събота, 9:00 – 19:00<br>
+      Неделя — почивен ден
+    </div>
+
+    <footer>
+      Това е демо страница. Името и данните са измислени.<br>
+      Страницата е направена от <a href="https://jaclinn70.github.io/smarttour-studio/">SmartTour Studio</a>
+    </footer>
+  </main>
+</body>
+</html>
